@@ -1,0 +1,43 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Testing & coverage
+coverage/
+**/coverage/
+
+# Misc
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Docker artifacts
+*.pid
+
+.cursor/
+GUIDE.md
